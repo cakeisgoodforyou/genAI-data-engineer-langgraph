@@ -1,0 +1,19 @@
+default:
+  project_id: "<my-project-id>"
+  location: "us-central1"
+  max_output_tokens: 10000
+  temperature: 0.2
+
+agents:
+  orchestrator:
+    model: "gemini-2.5-flash"
+  plan_refiner:
+    model: "gemini-2.5-flash"
+  generator:
+    model: "gemini-2.5-flash"
+  analyzer:
+    model: "gemini-2.5-flash"
+  error_refiner:
+    model: "gemini-2.5-flash"
+  feedback:
+    model: "none"

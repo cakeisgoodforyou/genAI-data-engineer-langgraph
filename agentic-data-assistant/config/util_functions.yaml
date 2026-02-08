@@ -1,0 +1,40 @@
+available_functions:
+  - name: execute_query
+    call_function: BIGQUERYSQL
+    description: Execute SQL query in BigQuery
+    args:
+      sql: "SQL query string"
+      project_id: "GCP project ID"
+    returns: "ExecutionOutput with query results"
+
+  - name: get_table_schema
+    call_function: BIGQUERYSCHEMA
+    description: Get schema for a BigQuery table
+    args:
+      table_fqn: "Fully qualified table name (dataset.table or project.dataset.table)"
+      project_id: "GCP project ID"
+    returns: "Dict with table schema including columns, types, descriptions"
+
+  - name: get_dataset_schema
+    call_function: BIGQUERYSCHEMA
+    description: Get schemas for all tables in a BigQuery dataset
+    args:
+      dataset_fqn: "Dataset name (dataset or project.dataset)"
+      project_id: "GCP project ID"
+    returns: "Dict of table schemas"
+
+  - name: read_file
+    call_function: LOADGCS
+    description: Read file from Google Cloud Storage
+    args:
+      path: "GCS path (gs://bucket/path/file)"
+    returns: "ExecutionOutput with file content"
+
+  - name: write_file
+    call_function: WRITEGCS
+    description: Write file to Google Cloud Storage
+    args:
+      path: "GCS path (gs://bucket/path/file)"
+      content: "File content (string, DataFrame, dict, or bytes)"
+      format: "File format (csv, parquet, json, yaml, or other)"
+    returns: "ExecutionOutput with written file URI"

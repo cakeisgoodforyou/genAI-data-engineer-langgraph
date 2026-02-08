@@ -1,0 +1,22 @@
+{
+  "plan": {
+    "steps": [
+      {
+        "call_function": "NONE | BIGQUERYSQL | BIGQUERYSCHEMA | EXECPYTHON | EXECSHELL | LOADGCS | WRITEGCS",
+        "call_function_args": {},
+        "expected_outputs": ["string"],
+        "code": {
+          "language": "sql | python | shell",
+          "content": "string",
+          "rationale": "string",
+          "confidence": 0.0,
+          "frozen": false
+        },
+        "completed": false,
+        "failed": false,
+        "error": null,
+        "frozen": false
+      }
+    ]
+  }
+}
